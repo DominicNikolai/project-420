@@ -1,7 +1,7 @@
 [![Foto Preview](preview/project-420.avif)](https://DominicNikolai.github.io/project-420)
 
 <div align="center" style="display: flex; justify-content: center;">
-  <a  href="https://github.com/DominicNikolai/project-420" target="_blank">&#8592;</a>
+  <a  href="https://github.com/DominicNikolai/project-419" target="_blank">&#8592;</a>
   &nbsp;&nbsp;
-  <a  href="https://github.com/DominicNikolai/project-420" target="_blank">&#8594;</a>
+  <a  href="https://github.com/DominicNikolai/project-421" target="_blank">&#8594;</a>
 </div>
